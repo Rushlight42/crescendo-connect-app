@@ -20,7 +20,7 @@ const footerLinks = {
   ],
 };
 
-export function Footer() {
+export default function Footer() {
   return (
     <footer className="bg-secondary/30 border-t border-border/50 pt-16 pb-8">
       <div className="container mx-auto px-4">
