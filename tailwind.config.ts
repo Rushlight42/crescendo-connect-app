@@ -63,8 +63,7 @@ export default {
         "orange-glow": "hsl(var(--orange-glow))",
       },
       fontFamily: {
-        display: ["Playfair Display", "serif"],
-        sans: ["-apple-system", "BlinkMacSystemFont", "Segoe UI", "Roboto", "sans-serif"],
+        sans: ["-apple-system", "BlinkMacSystemFont", "SF Pro Display", "SF Pro Text", "Helvetica Neue", "sans-serif"],
       },
       borderRadius: {
         lg: "var(--radius)",
