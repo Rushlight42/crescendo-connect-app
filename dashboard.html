@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Личный кабинет — Harmonia</title>
+  <meta name="description" content="Личный кабинет ученика музыкальной школы Harmonia" />
+  <link rel="icon" href="/public/favicon.ico" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header style="position:sticky;top:0;z-index:40;background:hsl(var(--background)/0.8);backdrop-filter:blur(16px);border-bottom:1px solid hsl(var(--border));padding:0 1.5rem;">
+    <div style="max-width:80rem;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:4rem;">
+      <a href="/" style="display:flex;align-items:center;gap:0.5rem;">
+        <div style="width:2.5rem;height:2.5rem;background:var(--gradient-accent);border-radius:0.75rem;display:flex;align-items:center;justify-content:center;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="hsl(var(--primary-foreground))" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        </div>
+        <span class="font-display" style="font-size:1.25rem;color:hsl(var(--foreground));">Мелодия</span>
+      </a>
+      <div style="display:flex;align-items:center;gap:1rem;">
+        <button class="btn btn-ghost btn-icon" style="position:relative;" aria-label="Уведомления">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+          <span class="notification-badge" style="background:hsl(var(--primary));color:hsl(var(--primary-foreground));">3</span>
+        </button>
+        <div class="avatar" style="border:2px solid hsl(var(--primary)/0.2);" id="headerAvatar"></div>
+        <button class="btn btn-ghost btn-sm" id="logoutBtn" style="color:hsl(var(--muted-foreground));">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" x2="9" y1="12" y2="12"/></svg>
+          Выйти
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main style="max-width:80rem;margin:0 auto;padding:1.5rem;">
+    <div style="margin-bottom:1.5rem;">
+      <h1 class="font-display" style="font-size:1.875rem;color:hsl(var(--foreground));" id="welcomeTitle">Добро пожаловать!</h1>
+      <p style="color:hsl(var(--muted-foreground));">Продолжайте своё музыкальное путешествие</p>
+    </div>
+
+    <!-- Stats -->
+    <div class="grid gap-4" style="grid-template-columns:repeat(2,1fr);margin-bottom:1.5rem;" id="statsGrid">
+      <!-- Filled by JS -->
+    </div>
+
+    <div class="grid gap-6" style="grid-template-columns:1fr;" id="mainGrid">
+      <!-- Upcoming Lessons -->
+      <div class="card-glass" style="padding:0;overflow:hidden;" id="lessonsCard">
+        <div style="padding:1.5rem 1.5rem 0;">
+          <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.25rem;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="hsl(var(--primary))" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg>
+            <h2 class="card-title font-display">Ближайшие уроки</h2>
+          </div>
+          <p class="card-description">Ваше расписание занятий</p>
+        </div>
+        <div style="padding:1.5rem;display:flex;flex-direction:column;gap:0.75rem;" id="lessonsContainer"></div>
+      </div>
+
+      <!-- Achievements -->
+      <div class="card-glass" style="padding:0;overflow:hidden;" id="achievementsCard">
+        <div style="padding:1.5rem 1.5rem 0;">
+          <div style="display:flex;align-items:center;gap:0.5rem;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="hsl(var(--primary))" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+            <h2 class="card-title font-display">Достижения</h2>
+          </div>
+        </div>
+        <div style="padding:1.5rem;" id="achievementsContainer"></div>
+      </div>
+    </div>
+
+    <!-- Courses Progress -->
+    <div class="card-glass" style="padding:0;overflow:hidden;margin-top:1.5rem;" id="coursesProgressCard">
+      <div style="padding:1.5rem 1.5rem 0;">
+        <div style="display:flex;align-items:center;gap:0.5rem;margin-bottom:0.25rem;">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="hsl(var(--primary))" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+          <h2 class="card-title font-display">Мои курсы</h2>
+        </div>
+        <p class="card-description">Прогресс обучения</p>
+      </div>
+      <div style="padding:1.5rem;" id="coursesContainer"></div>
+    </div>
+  </main>
+
+  <script src="/js/auth.js"></script>
+  <script src="/js/toast.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>
