@@ -1,28 +1,276 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Harmonia — Музыкальная школа нового поколения</title>
-    <meta name="description" content="Откройте мир музыки вместе с Harmonia. Индивидуальный подход, лучшие преподаватели, гибкое расписание. Уроки фортепиано, гитары, вокала и скрипки." />
-    <meta name="author" content="Harmonia Music School" />
-    <meta name="keywords" content="музыкальная школа, уроки музыки, фортепиано, гитара, вокал, скрипка, обучение музыке" />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harmonia — Музыкальная школа нового поколения</title>
+  <meta name="description" content="Откройте мир музыки вместе с Harmonia. Индивидуальный подход, лучшие преподаватели, гибкое расписание." />
+  <link rel="icon" href="/public/favicon.ico" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
 
-    <meta property="og:title" content="Harmonia — Музыкальная школа нового поколения" />
-    <meta property="og:description" content="Откройте мир музыки вместе с Harmonia. Индивидуальный подход, лучшие преподаватели, гибкое расписание." />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-logo">
+          <div class="navbar-logo-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="hsl(var(--primary-foreground))" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+          </div>
+          <span class="navbar-logo-text font-display">Мелодия</span>
+        </a>
+        <div class="navbar-links">
+          <a href="/" class="navbar-link">Главная</a>
+          <a href="/courses.html" class="navbar-link">Курсы</a>
+          <a href="/piano.html" class="navbar-link">Пианино</a>
+          <a href="#contacts" class="navbar-link">Контакты</a>
+        </div>
+        <div class="navbar-actions">
+          <a href="/auth.html" class="btn btn-ghost btn-sm">Войти</a>
+          <a href="/auth.html" class="btn btn-default btn-sm">Записаться</a>
+        </div>
+        <button class="navbar-mobile-toggle" id="mobileToggle" aria-label="Открыть меню">
+          <svg id="menuIconOpen" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+          <svg id="menuIconClose" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <div class="navbar-mobile-menu" id="mobileMenu">
+        <div style="display:flex;flex-direction:column;gap:0.5rem;padding-top:1rem;">
+          <a href="/">Главная</a>
+          <a href="/courses.html">Курсы</a>
+          <a href="/piano.html">Пианино</a>
+          <a href="#contacts">Контакты</a>
+          <div style="display:flex;flex-direction:column;gap:0.5rem;padding-top:1rem;border-top:1px solid hsl(var(--border));">
+            <a href="/auth.html" class="btn btn-ghost" style="justify-content:flex-start;">Войти</a>
+            <a href="/auth.html" class="btn btn-default">Записаться</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Harmonia — Музыкальная школа" />
-    <meta name="twitter:description" content="Откройте мир музыки. Уроки фортепиано, гитары, вокала и скрипки." />
-    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
-    
-    <link rel="canonical" href="https://harmonia-music.ru" />
-  </head>
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" style="background-image:url('/assets/hero-bg.jpg')">
+        <div class="hero-overlay-1"></div>
+        <div class="hero-overlay-2"></div>
+      </div>
+      <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none;">
+        <div style="position:absolute;top:25%;left:10%;width:16rem;height:16rem;background:hsl(var(--primary)/0.1);border-radius:9999px;filter:blur(64px);" class="animate-pulse-slow"></div>
+        <div style="position:absolute;bottom:25%;right:10%;width:24rem;height:24rem;background:hsl(var(--accent)/0.1);border-radius:9999px;filter:blur(64px);animation-delay:1s;" class="animate-pulse-slow"></div>
+        <div class="floating-note" style="top:33%;right:25%;font-size:3.75rem;color:hsl(var(--primary)/0.3);">&#9834;</div>
+        <div class="floating-note" style="bottom:33%;left:25%;font-size:5rem;color:hsl(var(--accent)/0.2);animation-delay:2s;">&#9835;</div>
+      </div>
+      <div style="position:relative;z-index:10;" class="container">
+        <div style="max-width:56rem;margin:0 auto;text-align:center;">
+          <div class="animate-fade-in" style="display:inline-flex;align-items:center;gap:0.5rem;padding:0.5rem 1rem;border-radius:9999px;background:hsl(var(--secondary)/0.8);backdrop-filter:blur(4px);border:1px solid hsl(var(--border)/0.5);margin-bottom:2rem;">
+            <span style="width:0.5rem;height:0.5rem;border-radius:9999px;background:hsl(var(--primary));" class="animate-pulse"></span>
+            <span style="font-size:0.875rem;color:hsl(var(--muted-foreground));">Более 500 учеников уже с нами</span>
+          </div>
+          <h1 id="heroTitle" class="font-display animate-fade-in" style="font-size:2.25rem;line-height:1.15;margin-bottom:1.5rem;animation-delay:0.1s;color:hsl(var(--foreground));">
+            Откройте мир <span class="text-gradient">музыки</span><br>вместе с нами
+          </h1>
+          <p class="animate-fade-in" style="font-size:1.125rem;color:hsl(var(--muted-foreground));max-width:42rem;margin:0 auto 2.5rem;animation-delay:0.2s;line-height:1.6;">
+            Индивидуальный подход к каждому ученику, лучшие педагоги города и гибкое расписание. Начните свой музыкальный путь уже сегодня.
+          </p>
+          <div class="animate-fade-in" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;animation-delay:0.3s;">
+            <a href="/auth.html" class="btn btn-hero btn-xl">
+              Записаться на пробный урок
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <button class="btn btn-hero-outline btn-xl">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+              Смотреть видео
+            </button>
+          </div>
+          <div class="animate-fade-in" style="display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:4rem;max-width:28rem;margin-left:auto;margin-right:auto;animation-delay:0.4s;">
+            <div style="text-align:center;"><div class="font-display" style="font-size:1.5rem;color:hsl(var(--primary));margin-bottom:0.25rem;">12+</div><div style="font-size:0.75rem;color:hsl(var(--muted-foreground));">Лет опыта</div></div>
+            <div style="text-align:center;"><div class="font-display" style="font-size:1.5rem;color:hsl(var(--primary));margin-bottom:0.25rem;">50+</div><div style="font-size:0.75rem;color:hsl(var(--muted-foreground));">Преподавателей</div></div>
+            <div style="text-align:center;"><div class="font-display" style="font-size:1.5rem;color:hsl(var(--primary));margin-bottom:0.25rem;">98%</div><div style="font-size:0.75rem;color:hsl(var(--muted-foreground));">Довольных учеников</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator"><div class="scroll-indicator-track"><div class="scroll-indicator-dot"></div></div></div>
+    </section>
 
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+    <!-- ADVANTAGES -->
+    <section style="padding:6rem 0;position:relative;overflow:hidden;" id="advantages">
+      <div style="position:absolute;inset:0;pointer-events:none;">
+        <div style="position:absolute;top:0;left:25%;width:24rem;height:24rem;background:hsl(var(--primary)/0.05);border-radius:9999px;filter:blur(64px);"></div>
+        <div style="position:absolute;bottom:0;right:25%;width:24rem;height:24rem;background:hsl(var(--accent)/0.05);border-radius:9999px;filter:blur(64px);"></div>
+      </div>
+      <div class="container" style="position:relative;z-index:10;">
+        <div style="text-align:center;max-width:42rem;margin:0 auto 4rem;">
+          <span class="section-label">Почему мы</span>
+          <h2 class="section-title font-display">Наши преимущества</h2>
+          <p class="section-subtitle">Мы создали идеальные условия для вашего музыкального развития</p>
+        </div>
+        <div class="grid gap-6 md-grid-cols-2 lg-grid-cols-4" id="advantagesGrid"></div>
+      </div>
+    </section>
+
+    <!-- COURSES -->
+    <section style="padding:6rem 0;position:relative;" id="courses">
+      <div style="position:absolute;inset:0;background:linear-gradient(to bottom,hsl(var(--background)),hsl(var(--secondary)/0.3),hsl(var(--background)));pointer-events:none;"></div>
+      <div class="container" style="position:relative;z-index:10;">
+        <div style="display:flex;flex-direction:column;gap:1.5rem;margin-bottom:3rem;" id="coursesHeader">
+          <div>
+            <span class="section-label">Направления</span>
+            <h2 class="section-title font-display">Популярные курсы</h2>
+            <p class="section-subtitle" style="max-width:36rem;">Выберите инструмент и начните свой путь к мастерству</p>
+          </div>
+          <a href="/courses.html" class="btn btn-outline" style="align-self:flex-start;">
+            Все курсы
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+        <div class="grid gap-6 md-grid-cols-2 lg-grid-cols-4" id="coursesGrid"></div>
+      </div>
+    </section>
+
+    <!-- TEACHERS -->
+    <section style="padding:6rem 0;position:relative;" id="teachers">
+      <div style="position:absolute;inset:0;background:linear-gradient(to bottom,hsl(var(--secondary)/0.2),hsl(var(--background)),hsl(var(--secondary)/0.2));pointer-events:none;"></div>
+      <div class="container" style="position:relative;z-index:10;">
+        <div style="text-align:center;max-width:42rem;margin:0 auto 4rem;">
+          <span class="section-label">Команда</span>
+          <h2 class="section-title font-display">Наши преподаватели</h2>
+          <p class="section-subtitle">Профессионалы высочайшего уровня, влюблённые в своё дело</p>
+        </div>
+        <div class="grid gap-6 md-grid-cols-2 lg-grid-cols-4" id="teachersGrid"></div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section style="padding:6rem 0;position:relative;overflow:hidden;" id="testimonials">
+      <div style="position:absolute;inset:0;pointer-events:none;">
+        <div style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:50rem;height:50rem;background:hsl(var(--primary)/0.05);border-radius:9999px;filter:blur(64px);"></div>
+      </div>
+      <div class="container" style="position:relative;z-index:10;">
+        <div style="text-align:center;max-width:42rem;margin:0 auto 4rem;">
+          <span class="section-label">Отзывы</span>
+          <h2 class="section-title font-display">Что говорят наши ученики</h2>
+          <p class="section-subtitle">Истории успеха тех, кто уже открыл для себя мир музыки</p>
+        </div>
+        <div style="max-width:56rem;margin:0 auto;">
+          <div class="testimonial-card">
+            <div class="testimonial-quote-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="hsl(var(--primary-foreground))" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></svg>
+            </div>
+            <div id="testimonialContent"></div>
+            <div class="testimonial-dots" id="testimonialDots"></div>
+          </div>
+          <div id="testimonialSideCards" style="display:none;grid-template-columns:repeat(2,1fr);gap:1.5rem;margin-top:1.5rem;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section style="padding:6rem 0;position:relative;overflow:hidden;" id="contacts">
+      <div style="position:absolute;inset:0;pointer-events:none;">
+        <div style="position:absolute;bottom:0;left:0;width:24rem;height:24rem;background:hsl(var(--primary)/0.1);border-radius:9999px;filter:blur(64px);"></div>
+        <div style="position:absolute;top:0;right:0;width:24rem;height:24rem;background:hsl(var(--accent)/0.1);border-radius:9999px;filter:blur(64px);"></div>
+      </div>
+      <div class="container" style="position:relative;z-index:10;">
+        <div style="text-align:center;max-width:42rem;margin:0 auto 4rem;">
+          <span class="section-label">Контакты</span>
+          <h2 class="section-title font-display">Свяжитесь с нами</h2>
+          <p class="section-subtitle">Запишитесь на пробный урок или задайте любой вопрос</p>
+        </div>
+        <div class="grid gap-12 lg-grid-cols-2" style="max-width:72rem;margin:0 auto;">
+          <div>
+            <div class="grid gap-6 sm-grid-cols-2" style="margin-bottom:2rem;" id="contactInfo"></div>
+            <div style="height:16rem;border-radius:1rem;background:hsl(var(--card)/0.5);border:1px solid hsl(var(--border)/0.5);overflow:hidden;position:relative;">
+              <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;">
+                <div style="text-align:center;">
+                  <div style="color:hsl(var(--primary)/0.5);margin:0 auto 0.5rem;">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+                  </div>
+                  <p style="color:hsl(var(--muted-foreground));">Интерактивная карта</p>
+                </div>
+              </div>
+              <div class="map-placeholder-grid" style="position:absolute;inset:0;"></div>
+            </div>
+          </div>
+          <div style="background:hsl(var(--card)/0.5);backdrop-filter:blur(4px);border:1px solid hsl(var(--border)/0.5);border-radius:1rem;padding:2rem;">
+            <h3 class="font-display" style="font-size:1.5rem;font-weight:600;margin-bottom:1.5rem;color:hsl(var(--foreground));">Записаться на пробный урок</h3>
+            <form id="contactForm" style="display:flex;flex-direction:column;gap:1.5rem;">
+              <div>
+                <label class="label" for="contactName">Ваше имя</label>
+                <input type="text" id="contactName" class="input" placeholder="Как к вам обращаться?" required style="background:hsl(var(--secondary)/0.5);" />
+              </div>
+              <div>
+                <label class="label" for="contactPhone">Телефон</label>
+                <input type="tel" id="contactPhone" class="input" placeholder="+7 (___) ___-__-__" required style="background:hsl(var(--secondary)/0.5);" />
+              </div>
+              <div>
+                <label class="label" for="contactMessage">Сообщение (опционально)</label>
+                <textarea id="contactMessage" class="textarea" placeholder="Расскажите, какой инструмент вас интересует" rows="4"></textarea>
+              </div>
+              <button type="submit" class="btn btn-hero btn-lg" style="width:100%;">
+                Отправить заявку
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg>
+              </button>
+              <p style="font-size:0.75rem;color:hsl(var(--muted-foreground));text-align:center;">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="grid gap-12 md-grid-cols-2 lg-grid-cols-4" style="margin-bottom:3rem;">
+        <div>
+          <a href="/" style="display:flex;align-items:center;gap:0.75rem;margin-bottom:1.5rem;">
+            <div class="navbar-logo-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="hsl(var(--primary-foreground))" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            </div>
+            <span class="font-display" style="font-size:1.25rem;font-weight:600;color:hsl(var(--foreground));">Harmonia</span>
+          </a>
+          <p style="color:hsl(var(--muted-foreground));font-size:0.875rem;line-height:1.625;">Музыкальная школа нового поколения. Раскройте свой талант вместе с лучшими преподавателями города.</p>
+        </div>
+        <div>
+          <h4 class="font-display" style="font-weight:600;margin-bottom:1rem;color:hsl(var(--foreground));">Курсы</h4>
+          <ul style="display:flex;flex-direction:column;gap:0.75rem;">
+            <li><a href="#" class="footer-link">Фортепиано</a></li>
+            <li><a href="#" class="footer-link">Гитара</a></li>
+            <li><a href="#" class="footer-link">Вокал</a></li>
+            <li><a href="#" class="footer-link">Скрипка</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-display" style="font-weight:600;margin-bottom:1rem;color:hsl(var(--foreground));">Школа</h4>
+          <ul style="display:flex;flex-direction:column;gap:0.75rem;">
+            <li><a href="#" class="footer-link">О нас</a></li>
+            <li><a href="#teachers" class="footer-link">Преподаватели</a></li>
+            <li><a href="#" class="footer-link">Блог</a></li>
+            <li><a href="#contacts" class="footer-link">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-display" style="font-weight:600;margin-bottom:1rem;color:hsl(var(--foreground));">Документы</h4>
+          <ul style="display:flex;flex-direction:column;gap:0.75rem;">
+            <li><a href="#" class="footer-link">Политика конфиденциальности</a></li>
+            <li><a href="#" class="footer-link">Пользовательское соглашение</a></li>
+            <li><a href="#" class="footer-link">Оплата и возврат</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p style="color:hsl(var(--muted-foreground));font-size:0.875rem;">&copy; 2024 Harmonia. Все права защищены.</p>
+        <span style="color:hsl(var(--muted-foreground));font-size:0.875rem;">Сделано с &#9834; в России</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/auth.js"></script>
+  <script src="/js/toast.js"></script>
+  <script src="/js/icons.js"></script>
+  <script src="/js/index.js"></script>
+</body>
 </html>
